@@ -18,7 +18,7 @@ This is a work-in-progress, built as a proof-of-concept. Please feel free to con
 
 # installation
  - fork, clone, or download the repository.
- - tune paramaters in [fetch-orcid.js](fetch-orcid.js) (see below)
+ - tune parameters in [fetch-orcid.js](fetch-orcid.js) (see below)
  - deploy via your github pages or webserver
 
 # setup
