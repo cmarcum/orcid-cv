@@ -109,6 +109,11 @@ a:hover {
         font-size: 0.8em;
     }
 
+    /* Increase margin for printed output */
+    ol {
+        margin-left: 2rem; 
+    }
+
     /* Hide elements that are screen-only */
     .no-print {
         display: none !important;
