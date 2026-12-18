@@ -33,6 +33,13 @@ header .orcid-id {
     color: var(--muted);
     font-size: 0.9rem;
     margin-top: 0.2rem;
+    overflow-wrap: break-word;
+}
+
+header .orcid-id a {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 section {
@@ -59,19 +66,81 @@ li {
 a {
     color: var(--primary);
     text-decoration: none;
+    overflow-wrap: break-word;
 }
 
 a:hover {
     text-decoration: underline;
 }
 
-@media (max-width: 600px) {
+img {
+    max-width: 100%;
+}
+
+.no-print button {
+    font-size: 1rem;
+    padding: 0.6rem 1.1rem;
+    border-radius: 6px;
+    border: 1px solid var(--primary);
+    background: white;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.no-print button:hover {
+    background: var(--primary);
+    color: white;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 0;
+    }
+
     .cv-container {
-        padding: 1rem;
+        padding: 1.25rem;
+        box-shadow: none;
+        border-top-width: 6px;
     }
 
     header h1 {
         font-size: 1.6rem;
+        line-height: 1.3;
+    }
+
+    section {
+        margin-top: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    ul, ol {
+        margin-left: 1rem;
+        padding-left: 0;
+    }
+
+    li {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 420px) {
+    header h1 {
+        font-size: 1.35rem;
+    }
+
+    .cv-container {
+        padding: 1rem;
+    }
+
+    .no-print {
+        text-align: center !important;
+    }
+
+    .no-print button {
+        width: 100%;
     }
 }
 
@@ -111,7 +180,7 @@ a:hover {
 
     /* Increase margin for printed output */
     ol {
-        margin-left: 2rem; 
+        margin-left: 2rem;
     }
 
     /* Hide elements that are screen-only */
